@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+scratch/
+civitai_hash_cache.json
+*.civitai.tmp
